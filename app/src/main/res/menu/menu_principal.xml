@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_inicio"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/menu_registro_material"
+        android:title="Registro Material" />
+
+    <item
+        android:id="@+id/menu_control_ingresos"
+        android:title="Control de Ingresos" />
+
+    <item
+        android:id="@+id/menu_control_salidas"
+        android:title="Control de Salidas" />
+
+    <item
+        android:id="@+id/menu_inventario"
+        android:title="Inventario en Tiempo Real" />
+
+    <item
+        android:id="@+id/menu_acerca_de"
+        android:title="Acerca de Nosotros" />
+
+    <item
+        android:id="@+id/menu_cerrar_sesion"
+        android:title="Cerrar sesión" />
+
+</menu>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/principal_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_general"
+    android:fillViewport="true"
+    tools:context=".PrincipalActivity"
+    tools:ignore="HardcodedText">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:minHeight="820dp"
+        android:orientation="vertical"
+        android:paddingStart="30dp"
+        android:paddingTop="42dp"
+        android:paddingEnd="30dp"
+        android:paddingBottom="28dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/txt_logo_app"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:fontFamily="sans-serif-condensed"
+                android:text="SCMO COMPANY"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/card_inicio"
+            android:layout_width="wrap_content"
+            android:layout_height="627dp"
+            android:layout_marginTop="55dp"
+            android:background="@drawable/card_oscura"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingStart="28dp"
+            android:paddingTop="50dp"
+            android:paddingEnd="28dp"
+            android:paddingBottom="32dp">
+
+            <ImageView
+                android:id="@+id/img_logo"
+                android:layout_width="336dp"
+                android:layout_height="341dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="Logo SCMO Company"
+                android:scaleType="fitCenter"
+                android:src="@drawable/logo" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="48dp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_ir_login"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/btn_beige"
+                android:fontFamily="sans-serif-medium"
+                android:text="Iniciar Sesión"
+                android:textAllCaps="false"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:backgroundTint="@null" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_ir_registro"
+                android:layout_width="match_parent"
+                android:layout_height="59dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/btn_rojo_suave"
+                android:fontFamily="sans-serif-medium"
+                android:text="Registro"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:backgroundTint="@null" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txt_social"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="34dp"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:text="Redes Sociales"
+            android:textColor="#B55550"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/contenedor_redes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="33dp"
+                android:layout_height="36dp"
+                android:background="@drawable/circulo_social"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="f"
+                android:textColor="#2D2F31"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/circulo_social"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="G"
+                android:textColor="#2D2F31"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="32dp"
+                android:layout_height="36dp"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/circulo_social"
+                android:fontFamily="sans-serif"
+                android:gravity="center"
+                android:text="in"
+                android:textColor="#2D2F31"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

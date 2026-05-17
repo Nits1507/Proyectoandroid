@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="beige_principal">#DAC0A3</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="negro">#000000</color>
+    <color name="rojo_suave">#B55550</color>
+    <color name="gris_tarjeta">#222327</color>
+    <color name="gris_fondo">#2D2F31</color>
+</resources>
